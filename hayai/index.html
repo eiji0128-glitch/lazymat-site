@@ -124,6 +124,12 @@ body{padding-bottom:80px}
 .v11 tbody td.us{padding-bottom:12px}
 .v11 tbody td .sg{display:block;margin:3px auto 0;height:18px}
 .v11 tbody td:not(.us) span{position:absolute;left:0;right:0;top:38px;bottom:0;margin:0;display:flex;align-items:center;justify-content:center}
+/* LINE の枠（予約ボタンの下。赤い予約ボタンより弱く見せるため、緑は塗らずに線と字だけ） */
+.lbox{margin:36px 20px 0;padding:22px 18px 20px;background:var(--bg);border-radius:6px;text-align:center}
+.lbox h3{font-size:var(--fs3);line-height:1.5}
+.lbox p{font-size:var(--fs4);line-height:1.7;padding-top:8px}
+.lbtn{display:block;margin-top:16px;padding:13px 12px;background:#fff;border:2px solid #06a54b;border-radius:6px;color:#067a39;font-size:var(--fs4);font-weight:700;line-height:1.4;text-decoration:none}
+.lbtn small{display:block;font-size:var(--fs5);font-weight:400;color:var(--sub)}
 </style>
 <!-- Google tag（GA4：Lazymat 記事LP・ティザー） -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-337E0PM0LB"></script>
@@ -272,7 +278,11 @@ fbq('init','1835393221093115');fbq('track','PageView');
     </ul>
   </div>
   <a class="btn" data-block="btn41" data-no="41" data-funnel="1" href="https://lazymat-go-hayai.pasharepi-eiji.workers.dev/" target="_blank" rel="noopener" data-dest="rakuten" data-cta="end">楽天で予約する<small>楽天市場の商品ページが開きます</small></a>
-  <p class="line">まだ決めていない方へ：予約や発売のお知らせを、<a href="https://line.me/R/ti/p/@089ghtqg" target="_blank" rel="noopener" data-dest="line" data-cta="line">LINEでお送りします</a>。</p>
+  <div class="lbox">
+    <h3 data-block="h3-42" data-no="42" data-funnel="0"><span class="nb">気になることは、</span><span class="nb">LINEで聞けます。</span></h3>
+    <p><span class="nb">大きさや使い心地など、</span><span class="nb">予約の前に</span><span class="nb">確かめたいことを</span><span class="nb">送ってください。</span><span class="nb">平日は24時間以内に</span><span class="nb">お返事します。</span></p>
+    <a class="lbtn" href="https://line.me/R/ti/p/@089ghtqg" target="_blank" rel="noopener" data-dest="line" data-cta="line_box">LINEで質問する<small>友だち追加の画面が開きます</small></a>
+  </div>
 </section>
 
 <footer>
